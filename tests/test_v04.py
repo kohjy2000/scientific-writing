@@ -53,6 +53,15 @@ class Workflow(unittest.TestCase):
         self.assertNotIn(review_sections(), draft)
         self.assertIn(review_sections(), edit)
         self.assertNotIn("## Six perspectives", verify)
+        language = (SKILL / "references/language-editing.md").read_text()
+        checks = language.split("## Sentence checks\n", 1)[1].split("\n## Preservation check", 1)[0].strip()
+        proposal = (SKILL / "references/proposal-editing.md").read_text()
+        self.assertIn(checks, edit)
+        self.assertNotIn(checks, draft)
+        self.assertNotIn(checks, verify)
+        for stage in (draft, edit, verify):
+            self.assertNotIn(proposal, stage)
+            self.assertNotIn("## Preservation check", stage)
         for prompt in (draft, edit, verify):
             data = json.loads(prompt.rsplit("INPUT (JSON)\n", 1)[1])
             self.assertEqual(data["paragraph_plan"], self.case["paragraph_plan"])
@@ -78,7 +87,8 @@ class Workflow(unittest.TestCase):
     def test_required_failure_retries_once(self):
         self.case.update(mode="from_draft", original=A)
         for stage in ("revise", "retry_revision"):
-            self.reply(stage, {"paragraph": BAD})
+            prompt = self.reply(stage, {"paragraph": BAD})
+            self.assertEqual("## Sentence checks\n" in prompt, stage == "revise")
             self.reply("verify", review(right=BAD))
         result = advance(self.state)
         self.assertEqual((result["status"], result["paragraph"]), ("kept", A))

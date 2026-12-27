@@ -1,4 +1,4 @@
 interface:
   display_name: "Scientific Writing"
-  short_description: "Plan, draft and review biomedical manuscripts"
-  default_prompt: "Use $scientific-writing to draft a biomedical Results paragraph from the approved claims and figure legends."
+  short_description: "Draft papers, polish academic prose and edit proposals"
+  default_prompt: "Use $scientific-writing to polish this draft in my voice, preserve the evidence and flag any unsupported claims."

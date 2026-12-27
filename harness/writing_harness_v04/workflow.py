@@ -3,6 +3,7 @@ from collections import Counter
 import re
 
 from ..writing_harness_v01.checks import fields, literals, require, text
+from ..writing_harness_v01.workflow import SKILL
 from ..writing_harness_v02 import workflow as v02
 from ..writing_harness_v03 import workflow as v03
 from .inputs import engine_case, mapping, prepare, values
@@ -112,6 +113,12 @@ def run(case, ask, audit):
     def request(stage, instruction, payload, skill=""):
         extra = {k: v for k, v in payload.items() if k not in ("brief", "opening_requirements")}
         data = {"scientific_claims": graph, "paragraph_plan": plan, **extra}
+        if stage == "revise":
+            guide = (SKILL / "references/language-editing.md").read_text(encoding="utf-8")
+            _, start, rest = guide.partition("## Sentence checks\n")
+            checks, end, _ = rest.partition("\n## Preservation check\n")
+            require(start and end and checks.strip(), "missing_sentence_checks")
+            instruction += "\n\n" + start + checks.strip()
         if stage != "verify":
             return ask(stage, BRIEF + "\n\n" + instruction, data, skill)
         # Change only the verifier's evidence response format. Preserve the blind

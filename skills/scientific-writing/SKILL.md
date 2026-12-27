@@ -1,6 +1,8 @@
 ---
 name: scientific-writing
-description: Plan, draft, review, revise and integrate biomedical research manuscripts from author decisions, study findings, figures and literature. Use especially for Introduction and Results, manuscript subheadings, figure-to-prose writing and scientific editing. Default to scientific writer. Offer co-author analysis only on explicit request. For a language-only polish of an existing draft, academic-humanizer may suffice.
+description: Plan, draft, review, revise and integrate biomedical manuscripts using the author's claims and evidence. Polish academic prose, abstracts, theses, rebuttals and reviews in the author's voice while preserving scientific content. Edit funding proposals, including NIH Specific Aims and NSF Project Summaries, for clarity and feasibility. Request new interpretations explicitly to enable a co-author perspective.
+metadata:
+  version: "1.1.0"
 ---
 
 # Scientific Writing
@@ -16,6 +18,16 @@ Write for a reader who knows the field but has never seen the project. Make the 
 - “Revise this passage”, “review the whole text critically”, “strengthen the logic” and “review as a journal editor” stay in B.
 - “Reconsider the interpretation as a co-author”, “what other explanations are there?” and “propose additional analyses” request C for that scope. A quotation, example, negation or old instruction alone never activates C.
 - For a mixed request, deliver the B task and separate the requested C advice. Do not silently turn a review into a rewrite.
+
+## Identify the document and the permitted changes
+
+Select by the user's request and the text being edited. A reference to a grant in a paper or an example inside the source does not change the task.
+
+- **Polish.** For language-only editing of an existing text, use [Language editing](references/language-editing.md). Preserve the argument, paragraph structure, claims, numbers, equations and citations. Flag substantive problems separately. Do not apply the broader restructuring permissions below. A request for an audit alone returns findings only.
+- **Funding proposals.** For an application, fellowship, Specific Aims page or project summary, use [Proposal editing](references/proposal-editing.md) and the language checks it identifies. Follow the requested scope, including review only or language only. Preserve the distinction between prior results, planned work and aspirations.
+- **Manuscripts.** For planning, drafting or substantive editing, use the workflow below. During revision apply the [sentence checks](references/language-editing.md#sentence-checks) before the final evidence check. For a mixed request, separate proposed changes outside the authorized scope.
+
+In a structured model request, use only the supplied guidance and evidence, respect the current stage and return exactly the required format. Do not add a change log to a JSON response or edit a selected paragraph after verification.
 
 ## Establish scope and evidence
 
@@ -41,4 +53,4 @@ For manuscript work use [Writing principles](references/writing-principles.md). 
 | Revise | Apply agreed changes to the requested scope. Check earlier feedback, nearby transitions and retained content. Return revised prose and briefly explain material changes unless clean copy alone was requested. |
 | Integrate | Read the complete requested span in order. Reconcile claim hierarchy, definitions, evidence, citations and transitions. Separate proposed changes from authorized edits. Verify the resulting document if edited. |
 
-Match manuscript language to the target text and explanation language to the user. Keep working notes out of deliverable prose. Do not automatically run another editing skill, recruit reviewers or create support files. A language-only request preserves content, structure and citations unless the user asks for more.
+Match manuscript language to the target text and explanation language to the user. Keep working notes out of deliverable prose. Do not automatically run another editing skill, recruit reviewers or create support files. Respect applicable AI disclosure rules. [Attribution](THIRD_PARTY_NOTICES.md)
