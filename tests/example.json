@@ -1,0 +1,41 @@
+{
+  "case": {
+    "mode": "full",
+    "original_side": "LEFT",
+    "scientific_claims": {
+      "high_level": {"H1": "Describe completeness and follow-up in the synthetic registry."},
+      "mid_level": {
+        "M1": {"claim": "A subset of records was complete.", "parents": ["H1"], "evidence": {"E1": "observed counts"}},
+        "M2": {"claim": "Describe follow-up separately.", "parents": ["H1"], "evidence": {"E2": "duration"}}
+      },
+      "supporting_evidence": {
+        "E1": {
+          "source": "Synthetic record audit", "population": "All records", "unit": "records",
+          "finding": "Records containing all fields.", "rows": {"complete": {"count": "18", "denominator": "30"}},
+          "citations": ["Fig. 1a"], "basis": "Synthetic test data", "status": "example",
+          "scope": "Describe completeness only."
+        },
+        "E2": {
+          "source": "Synthetic follow-up summary", "population": "Complete records", "unit": "days",
+          "finding": "Median follow-up.", "rows": {"follow_up": {"median": "77"}},
+          "citations": ["Fig. 1b"], "basis": "Synthetic test data", "status": "example",
+          "scope": "Next paragraph only."
+        }
+      }
+    },
+    "paragraph_plan": {
+      "id": "example1", "goal": "Describe record completeness.", "scope": "One English Results paragraph.",
+      "opening": {
+        "completeness": {"claim": "M1", "evidence": "E1", "message": "Give the complete and total counts.",
+                         "show": ["complete.count", "complete.denominator"]}
+      },
+      "required_evidence": {
+        "E1": {"claim": "M1", "instruction": "Report the count and total with their citation.",
+               "show": ["complete.count", "complete.denominator"]}
+      },
+      "optional_evidence": {}, "preferred_order": ["E1"], "reserved_for_next_paragraph": {"M2": "example2"},
+      "keep": []
+    }
+  },
+  "replies": []
+}
