@@ -2,7 +2,7 @@
 name: scientific-writing
 description: Plan, draft, review, revise and integrate biomedical manuscripts using the author's claims and evidence. Polish academic prose, abstracts, theses, rebuttals and reviews in the author's voice while preserving scientific content. Edit funding proposals, including NIH Specific Aims and NSF Project Summaries, for clarity and feasibility. Request new interpretations explicitly to enable a co-author perspective.
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Scientific Writing
