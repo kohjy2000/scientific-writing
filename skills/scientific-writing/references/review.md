@@ -46,6 +46,8 @@ These are synthetic tests. Do not transfer their values to an actual manuscript.
 
 ## After revising
 
+After splitting or joining sentences, match each claim to its citations, figures and tables before and after the edit. Can the reader still tell which evidence supports which claim? A reference at the end of the second sentence may appear to support only that sentence. If the supplied evidence does not establish how to distribute a shared citation, keep the original grouping and flag any ambiguity. Never guess which panel supports a finding.
+
 Compare old and new text against the approved decisions. Check retained findings, conditions, citations and figure calls, plus the transitions into and out of the passage. On full integration, read every requested section and reconcile the abstract, headings and conclusions with the body where in scope. Verify authorized file changes against the intended text.
 
 Report substantive errors before optional refinements. For each material issue, give the location, mismatch, consequence and smallest supported remedy. Distinguish a source conflict from a stylistic choice. When nothing warrants a change, say so. Never report an unperformed check as passed.

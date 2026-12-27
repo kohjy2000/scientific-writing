@@ -1,4 +1,4 @@
-# Scientific Writing · v1.1.0
+# Scientific Writing · v1.1.1
 
 Draft biomedical manuscripts from an author's claims, polish existing academic prose, or review a grant application. The [skill](skills/scientific-writing/SKILL.md) provides editorial guidance. An optional [Python harness](harness/writing_harness_v04/) prepares separate drafting, revision and review requests for a single Results paragraph.
 
@@ -10,7 +10,7 @@ Draft biomedical manuscripts from an author's claims, polish existing academic p
 
 ## Start with the skill
 
-For the skill alone, download [scientific-writing-v1.1.0.zip](https://github.com/kohjy2000/scientific-writing/releases/download/v1.1.0/scientific-writing-v1.1.0.zip) and extract the `scientific-writing` folder into your skills directory. The full repository includes the optional harness and tests.
+For the skill alone, download [scientific-writing-v1.1.1.zip](https://github.com/kohjy2000/scientific-writing/releases/download/v1.1.1/scientific-writing-v1.1.1.zip) and extract the `scientific-writing` folder into your skills directory. The full repository includes the optional harness and tests.
 
 Copy the `skills/scientific-writing` directory into the skills folder of your writing environment. For a local Codex installation on macOS or Linux, the following commands preserve any existing installation.
 
@@ -44,7 +44,9 @@ The order matters. A reader can understand the adjustment once the age differenc
 
 ## Polish a draft or proposal
 
-“It is worth noting that the median delay was 4 days (Table 2).” can become “The median delay was 4 days (Table 2).” If the draft claims the delay caused an outcome, a language-only edit flags that inference separately. An author sample can guide tone, spelling and sentence rhythm.
+When you ask for a language-only edit, the skill uses the 18 writing principles, 12 editing cases and review guide alongside the [language guide](skills/scientific-writing/references/language-editing.md). It preserves paragraph order and flags substantive issues separately. An author sample can guide tone, spelling and sentence rhythm.
+
+For example, “The two readers were in agreement” can become “The two readers agreed.” If the next clause says a question “remains open,” switching to “remained open” could make the problem sound historical. [Case 2](skills/scientific-writing/references/editing-examples.md#2-explain-both-directions-of-a-relationship) shows when “Conversely” helps readers recognize a reversal. After splitting or joining sentences, the editor checks [which findings each citation supports](skills/scientific-writing/references/review.md#after-revising).
 
 The optional local [preservation checker](skills/scientific-writing/scripts/check_polish.py) compares paragraph boundaries and recognized numbers, equations, references and citations in UTF-8 text. Separate paragraphs with blank lines. It reports where to look, without printing the input passages.
 

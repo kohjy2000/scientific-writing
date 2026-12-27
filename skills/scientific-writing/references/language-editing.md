@@ -4,6 +4,8 @@ Use this guide for an existing paper, thesis, abstract, literature review, revie
 
 ## Read before editing
 
+When polishing a manuscript, use the [principles](writing-principles.md), [cases](editing-examples.md) and [review guide](review.md) alongside this guide. Apply principles 1–4 and 18 to identify each claim, its limits and its evidence. Use 5–12 to understand the author's sequence without reorganizing it. For wording, use 13–17 and compare the **Revise** and **Keep** examples in the closest case. Keep a clear passage when the suggested edit solves no problem. If a guide is unavailable, identify the missing check.
+
 1. Identify the document, audience, author instructions and intended venue. Use any supplied style requirements. When a specific current rule matters, check its authoritative source without sending confidential text. Without a venue or sample, follow consistent usage in the draft.
 2. If the author supplied comparable work, note recurring choices in clause length, first person, transitions, placement of qualifications, terminology, spelling and notation. Match those choices when they serve the present text. Borrow no facts, citations or distinctive passages from the sample.
 3. Map each paragraph to its purpose. For each substantive claim locate its estimate, comparator, population, time point, table, figure or reference as applicable. Mark which material is present, missing or inconsistent. In a rebuttal, distinguish the reviewer's words, the authors' answer and changes actually made. Preserve quoted reviewer text.
@@ -13,7 +15,8 @@ Use this guide for an existing paper, thesis, abstract, literature review, revie
 
 ## Sentence checks
 
-- Replace generic openings, novelty claims and praise with the documented finding or problem. Remove empty emphasis, stock transitions, inflated descriptions, padding in lists and trailing clauses that imply unsupported significance. A specific technical term can be essential even if it often occurs in generic prose.
+- Replace generic openings, novelty claims and praise with the documented finding or problem. Remove empty emphasis, inflated descriptions, padding in lists and trailing clauses that imply unsupported significance. A specific technical term can be essential even if it often occurs in generic prose.
+- Before cutting or replacing a transition, identify what it signals. Preserve a contrast, a reason, a consequence or a reversal of direction. In [case 2](editing-examples.md#2-explain-both-directions-of-a-relationship), “Conversely” marks the reverse relationship. “Also” signals addition. Omit the transition only if the wording itself makes the relationship equally clear.
 - Treat “in recent years”, “it is worth noting”, “paves the way”, “novel”, “extensive” and “robust” as prompts to check what the phrase adds. Delete filler, keep documented distinctions and explain a comparison using its actual conditions. In a contribution list, identify the result behind each entry and keep required items intact.
 - Let the subject and verb name the observed relationship. Replace vague agents such as “experts” only if the source identifies them. Avoid cycling synonyms for one measure. Use active or passive voice according to what deserves emphasis. Keep natural uses of “we”.
 - Read long sentences for competing claims, buried subjects and shifting denominators. Split independent ideas when it helps. Keep each condition beside its result. Replace parenthetical em dashes in ordinary prose with commas, parentheses or separate sentences. Preserve technical punctuation, ranges, quoted text and mathematical minus signs.
@@ -23,6 +26,8 @@ Use this guide for an existing paper, thesis, abstract, literature review, revie
 - Match the author's established register, including disciplinary terminology and spelling. Preserve accurate definitions, formulas, symbols, technical labels and meaningful repetition. Leave an effective sentence unchanged when the alternative is merely a stylistic preference.
 
 ## Preservation check
+
+For manuscripts, apply [Review after revising](review.md#after-revising) and principle 18 to the changed passages in context. Compare verbs for timing, transitions for logic and sentence breaks for citation scope. If an edit alters the claim or leaves its support unclear, repair the wording or restore the original and flag any unresolved issue.
 
 Compare source and revision paragraph by paragraph before delivery. Check every value, sign, range, unit, uncertainty interval, group assignment, formula, identifier, cross-reference, citation key and claim. Check negative results and words such as “only”, “among”, “may” and “after adjustment”. Keep the same figure or reference attached to the same statement. If a factual issue cannot be resolved within scope, retain the affected text, identify it and avoid certifying it.
 

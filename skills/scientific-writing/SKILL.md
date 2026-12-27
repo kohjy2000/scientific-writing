@@ -2,7 +2,7 @@
 name: scientific-writing
 description: Plan, draft, review, revise and integrate biomedical manuscripts using the author's claims and evidence. Polish academic prose, abstracts, theses, rebuttals and reviews in the author's voice while preserving scientific content. Edit funding proposals, including NIH Specific Aims and NSF Project Summaries, for clarity and feasibility. Request new interpretations explicitly to enable a co-author perspective.
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Scientific Writing
@@ -23,7 +23,7 @@ Write for a reader who knows the field but has never seen the project. Make the 
 
 Select by the user's request and the text being edited. A reference to a grant in a paper or an example inside the source does not change the task.
 
-- **Polish.** For language-only editing of an existing text, use [Language editing](references/language-editing.md). Preserve the argument, paragraph structure, claims, numbers, equations and citations. Flag substantive problems separately. Do not apply the broader restructuring permissions below. A request for an audit alone returns findings only.
+- **Polish.** For language-only editing of academic prose, read the following four guides in full before editing. Read any truncated sections separately. Use the [18 writing principles](references/writing-principles.md) to identify what to preserve. Compare the relevant **Revise** and **Keep** passages in the [12 editing cases](references/editing-examples.md) to decide whether to edit. Follow [Language editing](references/language-editing.md) for wording, then use [Review](references/review.md) to compare the revision with the original. Preserve the argument, paragraph structure, claims, numbers, equations and citations. Flag substantive problems separately. An audit alone returns findings only.
 - **Funding proposals.** For an application, fellowship, Specific Aims page or project summary, use [Proposal editing](references/proposal-editing.md) and the language checks it identifies. Follow the requested scope, including review only or language only. Preserve the distinction between prior results, planned work and aspirations.
 - **Manuscripts.** For planning, drafting or substantive editing, use the workflow below. During revision apply the [sentence checks](references/language-editing.md#sentence-checks) before the final evidence check. For a mixed request, separate proposed changes outside the authorized scope.
 
@@ -39,7 +39,7 @@ For each substantive claim, privately connect the proposed wording to its exact 
 
 For substantive writing, read across the current manuscript to identify the relevant results and conditions. Edit only the requested span. Where the source is incomplete, work within what is available and identify any consequential gap.
 
-Before polishing, read the opening and closing sentences together. For a biological or clinical finding, foreground the observation and use statistics to support it. Keep linked tests together while they develop one argument. Explain what an additional test can clarify and how the result affects the conclusion. Restore missing premises, synthesis and transitions before trimming repetition. Keep an existing passage intact when the reader can already follow the reasoning.
+Before polishing, read the opening and closing sentences together. For a biological or clinical finding, foreground the observation and use statistics to support it. Keep linked tests together while they develop one argument. Explain what an additional test can clarify and how the result affects the conclusion. When substantive changes are authorized, restore missing premises, synthesis and transitions before trimming repetition. In Polish, flag missing reasoning or a need to reorganize the argument without making that change. Keep an existing passage intact when the reader can already follow the reasoning.
 
 ## Select the requested task
 
